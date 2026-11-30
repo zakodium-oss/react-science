@@ -8,9 +8,10 @@ import { cloneElement } from 'react';
  */
 export function normalizeIcon(icon: ButtonProps['icon'], size: number) {
   return !icon || typeof icon === 'string' ? (
-    <Icon icon={icon} size={size} />
+    <Icon aria-hidden icon={icon} size={size} />
   ) : (
     cloneElement(icon, {
+      'aria-hidden': true,
       style: {
         width: size,
         height: size,

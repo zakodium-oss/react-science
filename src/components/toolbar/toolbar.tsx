@@ -292,6 +292,7 @@ function ToolbarItemInternal(props: ToolbarItemInternalProps) {
             {/*For the icon to be properly styled, it should not have any siblings*/}
             <div style={{ display: 'contents' }}>{normalizedIcon}</div>
             <Icon
+              aria-hidden
               icon="caret-right"
               size={9}
               style={{
