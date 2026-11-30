@@ -1,5 +1,12 @@
 # Changelog
 
+## [24.2.1](https://github.com/zakodium-oss/react-science/compare/v24.2.0...v24.2.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **a11y:** make toolbar icons aria-hidden ([#1085](https://github.com/zakodium-oss/react-science/issues/1085)) ([595e3bb](https://github.com/zakodium-oss/react-science/commit/595e3bb25abade02f7302a1cc116c183f2bdc267))
+
 ## [24.2.0](https://github.com/zakodium-oss/react-science/compare/v24.1.4...v24.2.0) (2026-11-25)
 
 
