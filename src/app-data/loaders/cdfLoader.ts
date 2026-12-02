@@ -138,7 +138,7 @@ function chromatogram(reader: NetCDFReader): MeasurementBase['data'] {
   const detector = reader.getAttribute('detector_name') as string;
   let channel: string;
   if (/dad/i.test(detector)) {
-    const uvNumber = detector.match(/.*Sig=(?<uvNumber>\d+).*/)?.groups
+    const uvNumber = /.*Sig=(?<uvNumber>\d+).*/.exec(detector)?.groups
       ?.uvNumber;
     channel = `uv${Number(uvNumber) || ''}`;
   } else if (/tic/i.test(detector)) {

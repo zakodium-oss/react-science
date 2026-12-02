@@ -8,7 +8,7 @@ export const svgLineStyleFieldsSchema = z.object({
     .string()
     .trim()
     .regex(/^#[0-9a-fA-F]{6}$/, {
-      message: 'Color must be hexadecimal and should not contain alpha',
+      error: 'Color must be hexadecimal and should not contain alpha',
     })
     .optional(),
   strokeOpacity: stringToNumberOptional({

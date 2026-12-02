@@ -11,8 +11,11 @@ import { z } from 'zod';
 
 import type { Layout } from '../../../../src/components/form/components/input_groups/form_context.js';
 import { Section } from '../../../../src/components/form/components/layout/Section.js';
-import { AppForm, useForm } from '../../../../src/components/index.js';
-import { coerceNumberInput } from '../../../../src/components/index.ts';
+import {
+  AppForm,
+  coerceNumberInput,
+  useForm,
+} from '../../../../src/components/index.js';
 
 export default {
   title: 'Forms / Form / Tanstack / Inputs',
@@ -215,7 +218,7 @@ export function Select(props: InputProps) {
 
 const checkboxSchema = z.object({
   box: z.boolean().refine((value) => value, {
-    message: 'You must check the box',
+    error: 'You must check the box',
   }),
 });
 

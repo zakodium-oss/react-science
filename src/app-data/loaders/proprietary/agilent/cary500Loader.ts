@@ -75,7 +75,7 @@ async function convert(file: FileItem): Promise<MeasurementBase[]> {
 }
 
 function labelAndUnits(labelUnits: string) {
-  const groups = labelUnits.match(/(?<label>.*) \((?<units>.*)\)/)?.groups;
+  const groups = /(?<label>.*) \((?<units>.*)\)/.exec(labelUnits)?.groups;
   return groups
     ? { label: groups.label, units: groups.units }
     : { label: labelUnits, units: '' };
