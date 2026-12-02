@@ -34,11 +34,7 @@ const ContainerElement = styled.div<{
 }>`
   display: inline-block;
   grid-column: ${(props) =>
-    props.fullWidth
-      ? '1 / -1'
-      : props.layout === 'inline'
-        ? 'input'
-        : '1 / -1'};
+    props.fullWidth || props.layout !== 'inline' ? '1 / -1' : 'input'};
   height: ${(props) =>
     props.height === 'auto' ? props.height : `${props.height}px`};
   width: ${(props) => (props.contentFullWidth ? '100%' : 'fit-content')};

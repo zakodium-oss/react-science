@@ -6,6 +6,7 @@ import { action } from 'storybook/actions';
 import { z } from 'zod';
 
 import type {
+  FormProps,
   SVGLineStyleFieldsProps,
   SVGTextStyleFieldsProps,
 } from '../../../../src/components/index.js';
@@ -17,7 +18,6 @@ import {
   svgTextStyleFieldsSchema,
   useForm,
 } from '../../../../src/components/index.js';
-import type { FormProps } from '../../../../src/components/index.ts';
 
 const meta: Meta = {
   title: 'Forms / Form / Tanstack / FieldGroups',

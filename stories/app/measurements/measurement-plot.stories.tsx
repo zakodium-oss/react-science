@@ -28,6 +28,8 @@ Control.args = {
   dataIndex: 0,
   xVariableName: 'x',
   yVariableName: 'y',
+  zoom: 'horizontal',
+  wheelZoom: 'vertical',
   width: '100%',
   height: 300,
   crossHair: true,
@@ -41,22 +43,18 @@ Control.args = {
 
 Control.argTypes = {
   xVariableName: {
-    defaultValue: 'x',
     options: ['x', 'y', 't', 'a'],
     control: { type: 'select' },
   },
   yVariableName: {
-    defaultValue: 'y',
     options: ['x', 'y', 't', 'a'],
     control: { type: 'select' },
   },
   zoom: {
-    defaultValue: 'horizontal',
     options: ['horizontal', 'vertical', 'rectangular', ''],
     control: { type: 'select' },
   },
   wheelZoom: {
-    defaultValue: 'vertical',
     options: ['horizontal', 'vertical', ''],
     control: { type: 'select' },
   },
