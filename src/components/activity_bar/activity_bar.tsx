@@ -8,7 +8,10 @@ import { Button } from '../button/index.js';
 import { normalizeIcon } from '../icon.js';
 import { getTooltipLabel } from '../toolbar/tooltip_label.js';
 
-export interface ActivityBarProps extends Pick<ButtonGroupProps, 'aria-label'> {
+export interface ActivityBarProps extends Pick<
+  ButtonGroupProps,
+  'aria-label' | 'ref'
+> {
   children: ReactNode;
 }
 
@@ -37,19 +40,15 @@ const ActivityButtonGroup = styled(ButtonGroup)`
 `;
 
 export function ActivityBar(props: ActivityBarProps) {
-  const { children, 'aria-label': ariaLabel } = props;
-
   return (
     <ActivityButtonGroup
       role="toolbar"
-      aria-label={ariaLabel}
       aria-orientation="vertical"
       vertical
       size="large"
       variant="minimal"
-    >
-      {children}
-    </ActivityButtonGroup>
+      {...props}
+    />
   );
 }
 
