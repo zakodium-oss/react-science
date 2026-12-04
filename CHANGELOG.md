@@ -1,5 +1,12 @@
 # Changelog
 
+## [24.3.0](https://github.com/zakodium-oss/react-science/compare/v24.2.1...v24.3.0) (2026-12-04)
+
+
+### Features
+
+* **activity_bar:** allow to pass a ref ([#1089](https://github.com/zakodium-oss/react-science/issues/1089)) ([fecf86d](https://github.com/zakodium-oss/react-science/commit/fecf86db6d1cec4b0c8c5c237380585117ffe4ba))
+
 ## [24.2.1](https://github.com/zakodium-oss/react-science/compare/v24.2.0...v24.2.1) (2026-11-30)
 
 
