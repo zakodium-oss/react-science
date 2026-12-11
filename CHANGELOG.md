@@ -1,5 +1,12 @@
 # Changelog
 
+## [24.3.1](https://github.com/zakodium-oss/react-science/compare/v24.3.0...v24.3.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* update dependencies ([#1091](https://github.com/zakodium-oss/react-science/issues/1091)) ([037114d](https://github.com/zakodium-oss/react-science/commit/037114d9c18de87f524a7ea6913a6b8deaaa1dd2))
+
 ## [24.3.0](https://github.com/zakodium-oss/react-science/compare/v24.2.1...v24.3.0) (2026-12-04)
 
 
