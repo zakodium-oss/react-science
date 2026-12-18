@@ -1,5 +1,12 @@
 # Changelog
 
+## [24.3.2](https://github.com/zakodium-oss/react-science/compare/v24.3.1...v24.3.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* remove prod dependency on react-icons ([#1093](https://github.com/zakodium-oss/react-science/issues/1093)) ([95b7cf5](https://github.com/zakodium-oss/react-science/commit/95b7cf552c30c195050528db8048447e55f64523))
+
 ## [24.3.1](https://github.com/zakodium-oss/react-science/compare/v24.3.0...v24.3.1) (2026-12-11)
 
 
