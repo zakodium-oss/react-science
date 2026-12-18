@@ -1,6 +1,6 @@
+import { Icon } from '@blueprintjs/core';
 import styled from '@emotion/styled';
 import { useId, useMemo, useState } from 'react';
-import { FaArrowsAltH, FaExchangeAlt } from 'react-icons/fa';
 
 import type { MeasurementPlotProps } from '../helpers/index.js';
 import { MeasurementPlot } from '../helpers/index.js';
@@ -157,9 +157,9 @@ export function MeasurementExplorer(props: MeasurementExplorerProps) {
               }))
             }
           >
-            <FaExchangeAlt
+            <Icon
+              icon="swap-horizontal"
               style={{ marginTop: 2, cursor: 'pointer' }}
-              size="20"
             />
           </button>
         </div>
@@ -189,14 +189,14 @@ export function MeasurementExplorer(props: MeasurementExplorerProps) {
               }))
             }
           >
-            <FaArrowsAltH
+            <Icon
+              icon="arrows-horizontal"
               style={{
                 cursor: 'pointer',
                 border: '1px solid black',
                 padding: 1,
                 marginLeft: 2,
               }}
-              size="28"
             />
           </button>
         </MeasurementExplorerAction>
