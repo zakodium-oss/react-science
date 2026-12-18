@@ -1,8 +1,8 @@
 import { Button, MenuItem } from '@blueprintjs/core';
+import { ChevronDownIcon } from '@blueprintjs/icons';
 import type { ItemRenderer } from '@blueprintjs/select';
 import { Select } from '@blueprintjs/select';
 import styled from '@emotion/styled';
-import { FaChevronDown } from 'react-icons/fa';
 
 import FixedGradientPreview from '../preview/FixedGradientPreview.js';
 
@@ -19,10 +19,9 @@ const GradientSelectListbox = styled.div`
   border-radius: 0.25rem;
 `;
 
-const GradientSelectChevron = styled(FaChevronDown)`
+const GradientSelectChevron = styled(ChevronDownIcon)`
   position: absolute;
-  height: 100%;
-  top: 0;
+  top: 0.5rem;
   right: 0.5rem;
 `;
 

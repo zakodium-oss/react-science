@@ -1,17 +1,7 @@
 import { Dialog, DialogBody, DialogFooter, Tab, Tabs } from '@blueprintjs/core';
 import styled from '@emotion/styled';
 import { useState } from 'react';
-import {
-  FaArrowsAlt,
-  FaBook,
-  FaCogs,
-  FaGlasses,
-  FaMeteor,
-  FaNodeJs,
-  FaNpm,
-  FaReact,
-  FaTabletAlt,
-} from 'react-icons/fa';
+import { FaMeteor, FaNodeJs, FaNpm, FaReact } from 'react-icons/fa6';
 import { CanvasMoleculeEditor } from 'react-ocl';
 
 import {
@@ -285,9 +275,9 @@ function DemoPage(props: { openDialog: () => void }) {
             <Toolbar.Item tooltip="Logo" icon={<FaMeteor />} />
           </Toolbar>
           <Toolbar>
-            <Toolbar.Item tooltip="User manual" icon={<FaBook />} />
-            <Toolbar.Item tooltip="General settings" icon={<FaCogs />} />
-            <Toolbar.Item tooltip="Full screen" icon={<FaTabletAlt />} />
+            <Toolbar.Item tooltip="User manual" icon="book" />
+            <Toolbar.Item tooltip="General settings" icon="cog" />
+            <Toolbar.Item tooltip="Full screen" icon="fullscreen" />
           </Toolbar>
         </Header>
       </div>
@@ -299,8 +289,8 @@ function DemoPage(props: { openDialog: () => void }) {
       >
         <div>
           <Toolbar vertical>
-            <Toolbar.Item tooltip="Glasses" active icon={<FaGlasses />} />
-            <Toolbar.Item tooltip="Open in large mode" icon={<FaArrowsAlt />} />
+            <Toolbar.Item tooltip="View" active icon="eye-open" />
+            <Toolbar.Item tooltip="Open in large mode" icon="move" />
           </Toolbar>
         </div>
         <div

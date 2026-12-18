@@ -1,8 +1,6 @@
 import { Spinner } from '@blueprintjs/core';
 import type { FallbackProps } from 'react-error-boundary';
 import { ErrorBoundary } from 'react-error-boundary';
-import { FaBook, FaExpand, FaMeteor } from 'react-icons/fa';
-import { TbZoom } from 'react-icons/tb';
 import { useKbsGlobal } from 'react-kbs';
 
 import {
@@ -85,7 +83,7 @@ export default function MainLayout() {
       <Header>
         <Toolbar>
           <AboutDialogToolbarButton
-            icon={<FaMeteor />}
+            icon="flash"
             name="Logo"
             body={
               <p>
@@ -103,7 +101,7 @@ export default function MainLayout() {
           />
         </Toolbar>
         <Toolbar>
-          <Toolbar.Item tooltip="User manual" icon={<FaBook />} />
+          <Toolbar.Item tooltip="User manual" icon="book" />
           <FifoLoggerToolbarItem />
           <Toolbar.Item tooltip="General settings" icon="cog" />
           <FullscreenToolbarButton />
@@ -128,7 +126,7 @@ export default function MainLayout() {
                 style={{ minWidth: '300px' }}
               />
             }
-            icon={<TbZoom strokeWidth={3} />}
+            icon="zoom-in"
           />
           <Toolbar.Item
             tooltip={
@@ -142,7 +140,7 @@ export default function MainLayout() {
                 link="https://docs.nmrium.org/help/zoom-and-scale"
               />
             }
-            icon={<FaExpand />}
+            icon="zoom-to-fit"
           />
           <Toolbar.Item tooltip="Test tag" icon="align-center" tag="1" />
         </Toolbar>
